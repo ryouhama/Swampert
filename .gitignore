@@ -208,3 +208,9 @@ __marimo__/
 
 # ChromaDB data
 chroma_db/
+
+# Local directories (keep directory structure, ignore contents)
+evaluation/*
+!evaluation/.gitkeep
+documents/*
+!documents/.gitkeep
